@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+
+
+<!-- bebas font family link  -->
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+ 
+ <title>Document</title>
+ <style>
+  .bebas-font{
+   font-family: "Bebas Neue", sans-serif;
+  }
+ </style>
+</head>
+<body>
+ <header class="bg-[#FFFBF0] px-4  md:px-10 lg:px-50 py-4 md:py-6">
+  <!-- nav section -->
+  <nav class="grid grid-cols-1 md:grid-cols-2 py-10 gap-7 md:gap-2  items-center  ">
+      <div class="w-base md:w-xs">
+       <img src="icons/logo.png" alt="">
+      </div>
+       <ul class="flex font-medium text-base md:text-xl lg:text-2xl gap-x-4 lg:gap-x-8">
+          <li ><a href="#">Home</a></li>
+          <li ><a href="#">Products</a></li>
+          <li ><a href="#">About Us</a></li>
+          <li ><a href="#">Contact Us</a></li>
+       </ul>
+  </nav>
+  <!-- banner section -->
+  <div class="flex flex-col md:flex-row justify-between items-center  ">
+   <div class=" uppercase font-medium font-sans  leading-loose xs:flex-col ">
+        <h1 class="text-6xl md:text-8xl text-[#363958] leading-20 md:leading-32 font-semibold bebas-font">
+         <span class="text-[#FABE4C] ">Be the Penguins</span>
+         <br>
+         of Winter</h1>
+        <p class="textlg lowercase text-[#3E3E3E] w-90 md:w-100">Lorem Ipsum is simply dummy text of the printing
+        and typesetting industry.</p>
+        <button class="bg-gradient-to-r from-lime-600 to-lime-700 text-white  px-5 py-3 my-6 text-lg rounded-lg justify-between  cursor-pointer">
+         <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+          class="size-8 w-9 inline-block">
+          <path stroke-linecap="round" stroke-linejoin="round"
+           d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+         </svg> BUY NOW</button>
+   </div>
+   <div class="pb-5 md:pb-30 ">
+    <img class="" src="images/model.png" alt="image">
+   </div>
+  </div>
+ </header>
+<!-- famele card style  -->
+ <main class="max-w-7xl mx-auto px-4 ">
+<section class="  pt-32 ">
+ <h1 class="text-[#363958] text-5xl  pb-5 bebas-font font-semibold">WOMAN JACKET</h1>
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-2 md:gap-7 items-center">
+   <!-- card one style  -->
+   <div class=" shadow-lg  rounded-2xl">
+    <div class="p-4 flex justify-center ">
+      <img class=" p-4 bg-[#F1F1F1]  rounded-2xl" src="images/jacket-1.png" alt="">
+    </div>
+    <h2 class="text-2xl font-bold px-4 pt-2 pb-1">Yellow Coat Jacket</h2>
+    <p class="px-4  text-[#3E3E3E] text-base">Lorem Ipsum is simply dummy text of the
+      printing and typesetting industry.</p>
+      <div class="px-4 py-4 flex justify-between items-center">
+       <span class="text-4xl text-orange-500 font-semibold">$30</span>
+         <button
+          class="bg-gradient-to-r from-lime-600 to-lime-700 text-white  px-5 py-3 my-6 text-lg rounded-lg justify-between">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+           class="size-8 w-9 inline-block">
+           <path stroke-linecap="round" stroke-linejoin="round"
+            d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+          </svg> BUY NOW</button>
+      </div>
+   </div>
+   <!-- card second style  -->
+   <div class="  shadow-lg rounded-2xl">
+    <div class="p-4">
+      <img class=" p-4 bg-[#F1F1F1] rounded-2xl" src="images/jacket-2.png" alt="">
+    </div>
+    <h2 class="text-2xl font-bold px-4 pt-2 pb-1">Ladies Jacket</h2>
+    <p class="px-4  text-[#3E3E3E] text-base">Lorem Ipsum is simply dummy text of the
+      printing and typesetting industry.</p>
+      <div class="px-4 py-4 flex justify-between items-center">
+       <span class="text-4xl text-orange-500 font-semibold">$34</span>
+      <button
+       class="bg-gradient-to-r from-lime-600 to-lime-700 text-white  px-5 py-3 my-6 text-lg rounded-lg justify-between">
+       <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+        class="size-8 w-9 inline-block">
+        <path stroke-linecap="round" stroke-linejoin="round"
+         d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+       </svg> BUY NOW</button>
+      </div>
+   </div>
+   <!-- card third style  -->
+   <div class="  shadow-lg  rounded-2xl">
+    <div class="p-4">
+      <img class=" p-4 bg-[#F1F1F1] rounded-2xl" src="images/jacket-3.png" alt="">
+    </div>
+    <h2 class="text-2xl font-bold px-4 pt-2 pb-1">Woman Leather Jacket</h2>
+    <p class="px-4  text-[#3E3E3E] text-base">Lorem Ipsum is simply dummy text of the
+      printing and typesetting industry.</p>
+      <div class="px-4 py-4 flex justify-between items-center">
+       <span class="text-4xl text-orange-500 font-semibold">$27</span>
+      <button
+       class="bg-gradient-to-r from-lime-600 to-lime-700 text-white  px-5 py-3 my-6 text-lg rounded-lg justify-between">
+       <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+        class="size-8 w-9 inline-block">
+        <path stroke-linecap="round" stroke-linejoin="round"
+         d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+       </svg> BUY NOW</button>
+      </div>
+   </div>
+  
+  </div>
+</section>
+<!-- man card style  -->
+<section class=" pt-32 ">
+ <h1 class="text-[#363958]  text-5xl  pb-5 bebas-font font-semibold ">MAN JACKET</h1>
+  <div class=" grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3   gap-7  items-center">
+   <!-- card one style  -->
+   <div class="  shadow-lg  rounded-2xl">
+    <div class="p-4">
+      <img class=" p-4 bg-[#F1F1F1] rounded-2xl" src="images/jacket-4.png" alt="">
+    </div>
+    <h2 class="text-2xl font-bold px-4 pt-2 pb-1">Snowboard Jacket Mens</h2>
+    <p class="px-4  text-[#3E3E3E] text-base">Lorem Ipsum is simply dummy text of the
+      printing and typesetting industry.</p>
+      <div class="p-4 flex justify-between items-center">
+       <span class="text-4xl text-orange-500 font-semibold">$26</span>
+         <button
+          class="bg-gradient-to-r from-lime-600 to-lime-700 text-white  px-5 py-3 my-6 text-lg rounded-lg justify-between">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+           class="size-8 w-9 inline-block">
+           <path stroke-linecap="round" stroke-linejoin="round"
+            d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+          </svg> BUY NOW</button>
+      </div>
+   </div>
+   <!-- card second style  -->
+   <div class="  shadow-lg  rounded-2xl">
+    <div class="p-4">
+      <img class=" p-4 bg-[#F1F1F1]  rounded-2xl" src="images/jacket-5.png" alt="">
+    </div>
+    <h2 class="text-2xl font-bold px-4 pt-2 pb-1">Man Leather Jackets</h2>
+    <p class="px-4  text-[#3E3E3E] text-base">Lorem Ipsum is simply dummy text of the
+      printing and typesetting industry.</p>
+      <div class="p-4 flex justify-between items-center">
+       <span class="text-4xl text-orange-500 font-semibold">$40</span>
+         <button
+          class="bg-gradient-to-r from-lime-600 to-lime-700 text-white  px-5 py-3 my-6 text-lg rounded-lg justify-between">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+           class="size-8 w-9 inline-block">
+           <path stroke-linecap="round" stroke-linejoin="round"
+            d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+          </svg> BUY NOW</button>
+      </div>
+   </div>
+   <!-- card third style  -->
+   <div class=" shadow-lg  rounded-2xl">
+    <div class="p-4">
+      <img class=" p-4 bg-[#F1F1F1] rounded-2xl" src="images/jacket-6.png" alt="">
+    </div>
+    <h2 class="text-2xl font-bold px-4 pt-2 pb-1">Man Casual Jackets</h2>
+    <p class="px-4  text-[#3E3E3E] text-base">Lorem Ipsum is simply dummy text of the
+      printing and typesetting industry.</p>
+      <div class="p-4 flex justify-between items-center">
+       <span class="text-4xl text-orange-500 font-semibold">$29</span>
+        <button
+         class="bg-gradient-to-r from-lime-600 to-lime-700 text-white  px-5 py-3 my-6 text-lg rounded-lg justify-between">
+         <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+          class="size-8 w-9 inline-block">
+          <path stroke-linecap="round" stroke-linejoin="round"
+           d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+         </svg> BUY NOW</button>
+      </div>
+   </div>
+  
+  </div>
+</section>
+
+<!-- service section style  -->
+
+<section class="my-32">
+ <div class="grid grid-cols-1 md:grid-cols-2 gap-7  items-center">
+       <div class="">
+            <div class="flex items-center p-5 shadow-md rounded-2xl mb-4">
+              <img class="w-19 h-22 mr-9" src="icons/house.png" alt="">
+              <div>
+               <h2 class="text-2xl text-[#363958] font-medium">Find the perfect Fit</h2>
+               <p class="text-4 text-[#3E3E3E]">Everybody is different, which is why we offer styles for every body.</p>
+              </div>
+            </div>
+            <div class="flex items-center  shadow-md p-5 rounded-2xl mb-4">
+             <img class="w-19 h-22 mr-9" src="icons/box.png" alt="">
+             <div>
+              <h2 class="text-2xl text-[#363958] font-medium">Free Exchanges</h2>
+              <p class="text-4 text-[#3E3E3E]">One of the many reasons you can shop with peace mind.</p>
+             </div>
+            </div>
+            <div class="flex items-center   shadow-md p-5 rounded-2xl ">
+             <img class="w-19 h-22 mr-9" src="icons/question.png" alt="">
+             <div>
+              <h2 class="text-2xl text-[#363958] font-medium">Contact Our Seller</h2>
+              <p class="text-4 text-[#3E3E3E]">They are here to help you.That's Quite literally what we pay then for.</p>
+             </div>
+            </div>
+       </div>
+       <div class="   mt-10">
+        <img class="" src="images/shopping.png" alt="">
+       </div>
+ </div>
+</section>
+ </main>
+
+
+
+
+ <!-- <footer>
+  <div class="max-w-md mx-auto bg-white rounded-xl shadow-sm overflow-auto  md:max-w-2xl my-15">
+   <div class="md:flex p-5 ">
+    <div class="md:shrink-0">
+     <img class="h-48 w-full object-cover md:h-full md:w-48" src="images/shopping.png" alt="Modern building architecture">
+    </div>
+    <div class="p-8">
+     <div class="uppercase tracking-wide text-sm text-indigo-500 font-semibold">Company retreats</div>
+     <a href="#" class="block mt-1 text-lg leading-tight font-medium text-black hover:underline">Incredible accommodation
+      for your team</a>
+     <p class="mt-2 text-slate-500">Looking to take your team away on a retreat to enjoy awesome food and take in some
+      sunshine? We have a list of places to do just that.</p>
+    </div>
+   </div>
+  </div>
+ </footer> -->
+</body>
+</html>
